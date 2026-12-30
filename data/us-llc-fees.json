@@ -1,7 +1,7 @@
 {
   "source": "https://www.stateowl.com",
   "license": "CC BY 4.0",
-  "generated": "2026-12-15",
+  "generated": "2026-12-30",
   "fields": {
     "state": "State or district name",
     "abbr": "Postal abbreviation",
@@ -553,7 +553,7 @@
       "official_business_search": "https://mibusinessregistry.lara.state.mi.us/search/business",
       "stateowl_guide": "https://www.stateowl.com/michigan/",
       "last_verified": "2026-11-16",
-      "sources": "https://www.michigan.gov/lara/-/media/Project/Websites/lara/cscl/Folder6/Filing_Fees.pdf | https://www.michigan.gov/lara/bureau-list/cscl/corps/frequently-asked-questions | https://www.michigan.gov/lara/bureau-list/cscl/corps/limited-liability-co/filling-requirements-continued/annual-filings | https://www.michigan.gov/lara/-/media/Project/Websites/lara/cscl/NonImages_new/Corps/forms/llc/540-0725.pdf | https://www.michigan.gov/lara/bureau-list/cscl/corps/how-do-i/renewals/restore-my-llc | https://www.michigan.gov/lara/-/media/Project/Websites/lara/cscl/NonImages_new/Corps/Publications/BROCH-BusName_RevAugust2022.pdf"
+      "sources": "https://www.michigan.gov/lara/-/media/Project/Websites/lara/cscl/Folder6/Filing_Fees.pdf | https://www.michigan.gov/lara/bureau-list/cscl/corps/frequently-asked-questions | https://www.michigan.gov/lara/bureau-list/cscl/corps/limited-liability-co/filling-requirements-continued/annual-filings | https://www.michigan.gov/lara/bureau-list/cscl/corps/how-do-i/renewals/restore-my-llc | https://www.michigan.gov/lara/-/media/Project/Websites/lara/cscl/NonImages_new/Corps/Publications/BROCH-BusName_RevAugust2022.pdf | https://www.michigan.gov/taxes/business-taxes/new-biz/registration-faqs"
     },
     {
       "state": "Minnesota",
@@ -719,8 +719,8 @@
     {
       "state": "New Jersey",
       "abbr": "NJ",
-      "formation_fee_usd": 125,
-      "formation_fee_note": "Public Records Filing (certificate of formation). $125 for all for-profit entities; expedited service costs extra.",
+      "formation_fee_usd": 100,
+      "formation_fee_note": "Public Records Filing (certificate of formation). $100 for all for-profit entities; expedited service costs extra.",
       "report_name": "Annual Report",
       "report_frequency": "annual",
       "report_fee_usd": 75,
@@ -1019,7 +1019,7 @@
       "state": "Texas",
       "abbr": "TX",
       "formation_fee_usd": 300,
-      "formation_fee_note": "Form 205, Certificate of Formation. Online credit card payments add a $0.25 plus 2.25% convenience fee.",
+      "formation_fee_note": "Form 205, Certificate of Formation.",
       "report_name": "Franchise Tax Report and Public Information Report",
       "report_frequency": "annual",
       "report_fee_usd": null,
@@ -1033,10 +1033,10 @@
       "agent_change_fee_usd": 15,
       "reinstatement_fee_usd": null,
       "state_agency": "Texas Secretary of State",
-      "official_business_search": "https://www.sos.state.tx.us/corp/sosda/index.shtml",
+      "official_business_search": "https://www.sos.texas.gov/business/search-and-order-records",
       "stateowl_guide": "https://www.stateowl.com/texas/",
       "last_verified": "2026-11-12",
-      "sources": "https://www.sos.state.tx.us/corp/instructions/205.shtml | https://direct.sos.state.tx.us/help/help-corp.asp?pg=fee | https://www.comptroller.texas.gov/taxes/franchise | https://comptroller.texas.gov/taxes/franchise/coas-instructions.php | https://comptroller.texas.gov/taxes/franchise/current-2024.php | https://www.sos.state.tx.us/corp/contact.shtml"
+      "sources": "https://www.sos.texas.gov/business/start-a-texas-business | https://www.sos.texas.gov/business/fee-schedule | https://www.comptroller.texas.gov/taxes/franchise | https://comptroller.texas.gov/taxes/franchise/coas-instructions.php | https://comptroller.texas.gov/taxes/franchise/current-2024.php | https://www.sos.texas.gov/contact"
     },
     {
       "state": "Utah",
@@ -1128,7 +1128,7 @@
       "official_business_search": "https://ccfs.sos.wa.gov/",
       "stateowl_guide": "https://www.stateowl.com/washington/",
       "last_verified": "2026-11-16",
-      "sources": "https://www.sos.wa.gov/corporations-charities/business-entities/limited-liability-company-llc-professional-llc-pllc-filing-resource-page | https://www.sos.wa.gov/corporations-charities/frequently-asked-questions-faqs/fee-scheduleexpedited-service | https://www.sos.wa.gov/sites/default/files/2025-06/6.2025%20-%20LLC%20-%20COF_0.pdf | https://www.sos.wa.gov/corporations-charities/business-entities/filings-forms-information | https://www.sos.wa.gov/corporations-charities/frequently-asked-questions-faqs/online-filing-system-tools-resources | https://www.sos.wa.gov/corporations-charities/frequently-asked-questions-faqs/advanced-corporation-search"
+      "sources": "https://www.sos.wa.gov/corporations-charities/business-entities/limited-liability-company-llc-professional-llc-pllc-filing-resource-page | https://www.sos.wa.gov/corporations-charities/frequently-asked-questions-faqs/fee-scheduleexpedited-service | https://www.sos.wa.gov/sites/default/files/2025-06/6.2025%20-%20LLC%20-%20COF_0.pdf | https://www.sos.wa.gov/corporations-charities/business-entities/filings-forms-information | https://www.sos.wa.gov/corporations-charities/frequently-asked-questions-faqs/online-filing-system-tools-resources | https://www.sos.wa.gov/corporations-charities/public-notices/note-financial-institutions"
     },
     {
       "state": "West Virginia",

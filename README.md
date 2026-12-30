@@ -9,7 +9,7 @@ against the state's own fee schedules and forms; `last_verified` shows when.
 
 - **CSV:** [`data/us-llc-fees.csv`](data/us-llc-fees.csv)
 - **JSON:** [`data/us-llc-fees.json`](data/us-llc-fees.json) (same rows, plus field descriptions)
-- **Generated:** 2026-12-15
+- **Generated:** 2026-12-30
 
 ## At a glance
 
@@ -49,7 +49,7 @@ against the state's own fee schedules and forms; `last_verified` shows when.
 | [Nebraska](https://www.stateowl.com/nebraska/) | $100 | biennial | $25 | April 1 of every odd-numbered year. |
 | [Nevada](https://www.stateowl.com/nevada/) | $75 | annual | $350 | Each year by the last day of the formation anniversary month. |
 | [New Hampshire](https://www.stateowl.com/new-hampshire/) | $100 | annual | $100 | April 1 each year. The filing period opens January 1. |
-| [New Jersey](https://www.stateowl.com/new-jersey/) | $125 | annual | $75 | The last day of the month in which the business was formed, every year. |
+| [New Jersey](https://www.stateowl.com/new-jersey/) | $100 | annual | $75 | The last day of the month in which the business was formed, every year. |
 | [New Mexico](https://www.stateowl.com/new-mexico/) | $50 | none | — | No annual report for LLCs. |
 | [New York](https://www.stateowl.com/new-york/) | $200 | biennial | $9 | In the calendar month the Articles were filed, starting two years after filing and every two years after. |
 | [North Carolina](https://www.stateowl.com/north-carolina/) | $125 | annual | $200 | April 15 each year, starting the year after the LLC is created. |
