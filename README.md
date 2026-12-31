@@ -89,6 +89,11 @@ missed and the state closed the company, the reinstatement fee applies; this gui
 see when [foreign LLC registration](https://www.stateowl.com/foreign-llc/) is needed. If the owner has relocated, there are three ways to
 [move an LLC to another state](https://www.stateowl.com/move-llc-to-another-state/), and their costs can differ a lot.
 
+**Checking a business name or status.** The `official_business_search` column links to each state's own search tool. Some work
+differently from others, so StateOwl has walkthroughs, including the [Florida business entity search](https://www.stateowl.com/florida/),
+[North Carolina business entity search](https://www.stateowl.com/north-carolina/), [Missouri business entity search](https://www.stateowl.com/missouri/),
+[Utah business lookup](https://www.stateowl.com/utah/) and [Arkansas business entity search](https://www.stateowl.com/arkansas/).
+
 ## Fields
 
 | Field | Meaning |
