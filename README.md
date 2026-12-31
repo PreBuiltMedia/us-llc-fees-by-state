@@ -5,11 +5,11 @@ formation fees, annual and biennial report fees and due dates, name reservation,
 foreign registration, registered agent changes and reinstatement, with the official source for each state.
 
 Maintained by **[StateOwl](https://www.stateowl.com)**, a free reference for US state business registries. Every figure is checked
-against the state's own fee schedules and forms; `last_verified` shows when.
+against the state's own fee schedules and forms ([how we verify](https://www.stateowl.com/how-we-verify/)); `last_verified` shows when.
 
 - **CSV:** [`data/us-llc-fees.csv`](data/us-llc-fees.csv)
 - **JSON:** [`data/us-llc-fees.json`](data/us-llc-fees.json) (same rows, plus field descriptions)
-- **Generated:** 2026-12-30
+- **Generated:** 2026-12-31
 
 ## At a glance
 
@@ -72,6 +72,22 @@ against the state's own fee schedules and forms; `last_verified` shows when.
 | [Wyoming](https://www.stateowl.com/wyoming/) | $100 | annual | $60 | Each year on the first day of the formation anniversary month. |
 
 Full state guides, with step-by-step filing instructions and every source: **https://www.stateowl.com**
+
+## What the fees cover
+
+**Starting an LLC.** The formation fee is only part of the first-year bill. The [LLC cost calculator](https://www.stateowl.com/llc-cost-calculator/)
+adds up the filing fee, yearly reports and other state costs for year 1 and over 5 years. For what is changing next year,
+see the [2027 LLC fees by state](https://www.stateowl.com/llc-fees-2027/).
+
+**Keeping it active.** Most states want a report every year or two. The calendar of
+[LLC annual report due dates](https://www.stateowl.com/llc-annual-report-due-dates/) lists the 2027 deadlines and late penalties. If a report was
+missed and the state closed the company, the reinstatement fee applies; this guide covers
+[how to reinstate an LLC](https://www.stateowl.com/reinstate-llc/). Banks and other states may ask for a
+[certificate of good standing](https://www.stateowl.com/good-standing/), which goes by a different name in some states.
+
+**Working in more than one state.** The foreign registration fee is what an out-of-state LLC pays to do business in a state;
+see when [foreign LLC registration](https://www.stateowl.com/foreign-llc/) is needed. If the owner has relocated, there are three ways to
+[move an LLC to another state](https://www.stateowl.com/move-llc-to-another-state/), and their costs can differ a lot.
 
 ## Fields
 
